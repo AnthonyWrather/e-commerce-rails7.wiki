@@ -12,7 +12,7 @@ It uses
 
 It is deployed on [Render](https://www.render.com) for the website and database, an [AWS](https://aws.amazon.com) bucket for the images and it is integrated with a [Stripe](https://www.stripe.com) sandpit for simulated payments.
 
-It is still under construction with more features being added and bugs being squished.
+It is still under construction with more features being added and bugs being squished everyday.
 
 You can find the test deployment on Render running in a free environment.
 The free environments shutdown when idle so you may see it waking up on first use.
