@@ -10,7 +10,7 @@ It uses
 * Tailwind
 * postgresql
 
-It is deployed on [Render](www.render.com) for the website and database and is integrated with a [Stripe](www.stripe.com) sandpit for simulated payments.
+It is deployed on [Render](https://www.render.com) for the website and database and is integrated with a [Stripe](https://www.stripe.com) sandpit for simulated payments.
 
 It is still under construction with more features being added and bugs being squished.
 
