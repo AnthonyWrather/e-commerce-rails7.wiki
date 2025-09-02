@@ -14,7 +14,7 @@ It is deployed on [Render](https://www.render.com) for the website and database,
 
 It is still under construction with more features being added and bugs being squished everyday.
 
-You can find the test deployment on Render running in a free environment.
-The free environments shutdown when idle so you may see it waking up on first use.
+You can find the test deployment on Render.
 
 [E-Commerce-Rails7 App](https://e-commerce-rails7.onrender.com)
+
