@@ -12,9 +12,26 @@ It uses
 
 It is deployed on [Render](https://www.render.com) for the website and database, an [AWS](https://aws.amazon.com) bucket for the images and it is integrated with a [Stripe](https://www.stripe.com) sandpit for simulated payments.
 
-It is still under construction with more features being added and bugs being squished everyday.
+It is still under construction with more features being added and bugs being squished every day.
 
 You can find the test deployment on Render.
 
 [E-Commerce-Rails7 App](https://e-commerce-rails7.onrender.com)
+
+## PoC App Outline
+
+For the PoC there is just a few basic features implemented.
+
+For Customers
+* 1 Level of Categories for the Products.
+* A Product can be a single item or there can be Size variants.
+* You can Checkout via Stripe, enter your delivery details and pay for your Products.
+
+For the Store Owner
+* A basic Dashboard displaying the last 7 days of sales and the most recent Unfulfilled Orders.
+* The ability to manage Categories.
+* The ability to manage Products.
+* The ability to view/manage Orders and mark them as Fulfilled.
+
+
 
