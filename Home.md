@@ -33,5 +33,21 @@ For the Store Owner
 * The ability to manage Products.
 * The ability to view/manage Orders and mark them as Fulfilled.
 
+## Accounts required
+
+For the Test environment.
+* GitHub - Source code.
+* Render - Hosting.
+* AWS - Image storage.
+* Stripe - Payments.
+* Google Analytics - Website usage.
+* DNS Service - If you want to use a Custom Domain Name.
+
+For the Development environment you also need.
+* NGROK - To route the Webhook from Stripe to your local Dev Env.
+
+
+
+
 
 
