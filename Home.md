@@ -10,7 +10,7 @@ It uses
 * Tailwind
 * postgresql
 
-It is deployed on [Render](https://www.render.com) for the website and database, an [AWS](https://aws.amazon.com) bucket for the images and it is integrated with a [Stripe](https://www.stripe.com) sandpit for simulated payments.
+It is deployed on [Render](https://www.render.com) for the website and database, an [AWS](https://aws.amazon.com) bucket for the images and it is integrated with a [Stripe](https://www.stripe.com) sandpit for simulated payments. It is connected to [Google Analytics]() for some basic business intelligence and to enable future marketing options.
 
 It is still under construction with more features being added and bugs being squished every day.
 
