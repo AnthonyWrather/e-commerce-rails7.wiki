@@ -1,10 +1,9 @@
 # Data Control
 Your data and your customers data needs to be looked after in a safe and secure manner.
 
-This section explains where you data is stored in this version of the website/app.
+This section explains where your data is stored in this version of the website/app and who takes responsibility for what.
 
-Picture of data layout.
-
+![Data Layout ](https://github.com/user-attachments/assets/27a11ddd-5a63-4e06-a104-c634014bca3d)
 
 There is source code on GitHub which is used to deploy the website to various environments.
 
