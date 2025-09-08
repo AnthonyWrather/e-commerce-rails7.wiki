@@ -5,6 +5,7 @@ This section explains where you data is stored in this version of the website/ap
 
 Picture of data layout.
 
+
 There is source code on GitHub which is used to deploy the website to various environments.
 
 There is Render where the Test and Production environments are hosted and the database is hosted. This database contains Customer sensitive information such as name, orders and contact details but nothing financially sensitive.
