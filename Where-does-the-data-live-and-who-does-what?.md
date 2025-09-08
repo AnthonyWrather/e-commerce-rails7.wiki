@@ -9,27 +9,34 @@ This section explains where your data is stored in this version of the website/a
 
 ![Data Layout ](https://github.com/user-attachments/assets/27a11ddd-5a63-4e06-a104-c634014bca3d)
 
+### GitHub
 There is source code on GitHub which is used to deploy the website to various environments.<br>
 The GitHub account is owned by the Company.
 
+### Render
 There is a Render account where the Test and Production environments are hosted and the database is hosted.<br>
 This database contains Customer sensitive information such as name, orders and contact details but nothing financially sensitive.<br>
 The Render account is owned by the Company.
 
+### AWS/GCP
 There is an AWS or GCP storage area for the Category and Product images.<br>
 The AWS/GCP account is owned by the Company.
 
+### Stripe
 There is a Stripe account which looks after Payments and financially sensitive data.<br>
 This API can also provide Stock Control and Invoice services.<br>
 The Stripe account is owned by the Company.
 
+### ShipStation
 There is an optional ShipStation API for Shipping via many different carriers.<br>
 They can also provide other services. TBC.<br>
 The ShipStation account is owned by the Company.
 
+### Google Analytics
 There is a Google Analytics account required for Performance and Usage monitoring.<br>
 The Google Analytics account is owned by the Company.
 
+### Ancillary Services
 There are ancillary services required to register a Domain Name and looking after Hostnames e.g. www.yourcompanyname.co.uk
 The ancillary accounts are owned by the Company.
 
