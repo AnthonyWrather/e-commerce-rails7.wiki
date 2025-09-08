@@ -37,7 +37,7 @@ There is a Google Analytics account required for Performance and Usage monitorin
 The Google Analytics account is owned by the Company.
 
 ### Ancillary Services
-There are ancillary services required to register a Domain Name and looking after Hostnames e.g. www.yourcompanyname.co.uk
+There are ancillary services required to register a Domain Name and looking after Hostnames e.g. www.yourcompanyname.co.uk<br>
 The ancillary accounts are owned by the Company.
 
 ## Process Control
