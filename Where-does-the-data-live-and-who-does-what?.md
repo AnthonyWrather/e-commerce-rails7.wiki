@@ -15,6 +15,11 @@ Data Location
 * The Customer data on the Payments system (Stripe) contains the Customer financial data.
 * The Customer data on the Shipping system (TBC ShipStation maybe?) contains the Customer Delivery details.
 
+Roles
+* The Developer - Responsible for the technical Website/Deployment work, monitoring the Website performance, health and security.
+* The Administrator - The Company representative who is responsible for maintaining the Products/Categories, fulfilling the Orders and managing the Payments account (Stripe) 
+* The Customer - The end consumer who will browse the Products, place orders and make payments for the goods and shipping.
+
 ***
 
 ## Data Control
