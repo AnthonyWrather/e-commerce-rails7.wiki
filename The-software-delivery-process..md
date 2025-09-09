@@ -10,6 +10,8 @@ The overall development process follows this sequence.
 
 ![The Scrum Process](https://github.com/user-attachments/assets/b772231e-6e36-49f3-ae28-aada02d4122c)
 
+There are five rituals for the SCRUM process.
+
 * Product Backlog Refinement
 * Sprint Planning
 * Daily Standup
