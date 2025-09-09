@@ -2,6 +2,19 @@
 
 This section explains where your data is stored in this version of the website/app and who takes responsibility for what.
 
+In broad terms
+
+* The Company owns the source code for the Website.
+* The Company owns the Website.
+* The Company owns all the supporting accounts.
+* The Company has full control of its finances at all times.
+
+* The Customer data on the Website only contains the Customer name, Contact details and Order details.
+* The Customer data on the Payments system (Stripe) contains the Customer financial data.
+* The Customer data on the Shipping system (TBC ShipStation maybe?) contains the Customer Delivery details.
+
+
+
 ## Data Control
 Your data and your customers data needs to be looked after in a safe and secure manner.
 
