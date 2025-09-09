@@ -13,7 +13,7 @@ The overall development process follows this sequence.
 In a larger project there will be a number of different people who are Stakeholders in the Product and a number of Development roles.
 For smaller projects there may be just one or two Stakeholders and one Developer.
 
-Communications are through meetings, a [WiKi](https://github.com/AnthonyWrather/e-commerce-rails7/wiki) (Knowledge Base) on GitHub, a [Kanban]() (Work Status) board on GitHub and a [Ticket]() (Work Item) system on GitHub.
+Communications are through meetings, a [WiKi](https://github.com/AnthonyWrather/e-commerce-rails7/wiki) (Knowledge Base) on GitHub, a [Kanban](https://github.com/users/AnthonyWrather/projects/3/views/2) (Work Status) board on GitHub and a [Ticket](https://github.com/AnthonyWrather/e-commerce-rails7/issues) (Work Item) system on GitHub.
 
 There are five rituals for the SCRUM process.
 
