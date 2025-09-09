@@ -7,7 +7,7 @@ Your data and your customers data needs to be looked after in a safe and secure 
 
 This section explains where your data is stored in this version of the website/app.
 
-![Data Layout ](https://github.com/user-attachments/assets/27a11ddd-5a63-4e06-a104-c634014bca3d)
+![Data Layout(1)](https://github.com/user-attachments/assets/c4f14746-473a-4ff7-86c4-785f9b1cd392)
 
 ### GitHub
 There is source code on GitHub which is used to deploy the website to various environments.<br>
