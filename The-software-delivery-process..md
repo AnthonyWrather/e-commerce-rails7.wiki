@@ -10,6 +10,11 @@ The overall development process follows this sequence.
 
 ![The Scrum Process](https://github.com/user-attachments/assets/b772231e-6e36-49f3-ae28-aada02d4122c)
 
+In a larger project there will be a number of different people who are Stakeholders in the Product and a number of Development roles.
+For smaller projects there may be just one or two Stakeholders and one Developer.
+
+Communications are through meetings, a [WiKi](https://github.com/AnthonyWrather/e-commerce-rails7/wiki) (Knowledge Base) on GitHub, a [Kanban]() (Work Status) board on GitHub and a [Ticket]() (Work Item) system on GitHub.
+
 There are five rituals for the SCRUM process.
 
 * Product Backlog Refinement
