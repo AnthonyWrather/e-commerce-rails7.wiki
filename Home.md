@@ -26,6 +26,8 @@ Administration<br>
 Email Testing<br>
 [E-Commerce-Rails7 Email Testing](https://e-commerce-rails7.onrender.com/letter_opener)
 
+***
+
 ## PoC App Outline
 
 For the PoC there is just a few basic features implemented.
@@ -41,6 +43,8 @@ For the Store Owner
 * The ability to manage Products.
 * The ability to view/manage Orders and mark them as Fulfilled.
 
+***
+
 ## Accounts required
 
 For the Test environment.
@@ -48,6 +52,7 @@ For the Test environment.
 * Render - Hosting.
 * AWS - Image storage.
 * Stripe - Payments.
+* ShipStation - Shipping.
 * Google Analytics - Website usage.
 * DNS Service - If you want to use a Custom Domain Name.
 
