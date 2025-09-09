@@ -12,4 +12,6 @@ The overall development process follows this sequence.
 
 The Environments are structured like this.
 
+TODO: Need to add ShipStation to this diagram.
+
 ![DevCICD Pipeline](https://github.com/user-attachments/assets/bbafe362-7cc2-45a4-b031-59b705da2997)
