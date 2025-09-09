@@ -4,7 +4,7 @@ It all starts with a GitHub issue.
 
 ***
 
-## Overview
+## Process Overview
 
 The overall development process follows this sequence.
 
