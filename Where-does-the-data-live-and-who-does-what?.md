@@ -4,16 +4,18 @@ This section explains where your data is stored in this version of the website/a
 
 In broad terms
 
+Ownership
 * The Company owns the source code for the Website.
 * The Company owns the Website.
 * The Company owns all the supporting accounts.
 * The Company has full control of its finances at all times.
 
+Data Location
 * The Customer data on the Website only contains the Customer name, Contact details and Order details.
 * The Customer data on the Payments system (Stripe) contains the Customer financial data.
 * The Customer data on the Shipping system (TBC ShipStation maybe?) contains the Customer Delivery details.
 
-
+***
 
 ## Data Control
 Your data and your customers data needs to be looked after in a safe and secure manner.
@@ -52,6 +54,8 @@ The Google Analytics account is owned by the Company.
 ### Ancillary Services
 There are ancillary services required to register a Domain Name and looking after Hostnames e.g. www.yourcompanyname.co.uk<br>
 The ancillary accounts are owned by the Company.
+
+***
 
 ## Process Control
 
