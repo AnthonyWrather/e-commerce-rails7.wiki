@@ -17,7 +17,12 @@ It is still under construction with more features being added and bugs being squ
 
 You can find the test deployment on Render.
 
-[E-Commerce-Rails7 App](https://e-commerce-rails7.onrender.com)
+Storefront
+[E-Commerce-Rails7 Storefront](https://e-commerce-rails7.onrender.com)
+Administration
+[E-Commerce-Rails7 Administration](https://e-commerce-rails7.onrender.com/admin)
+Email Testing
+[E-Commerce-Rails7 App](https://e-commerce-rails7.onrender.com/letter_opener)
 
 ## PoC App Outline
 
