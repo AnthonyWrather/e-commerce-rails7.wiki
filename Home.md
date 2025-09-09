@@ -24,7 +24,7 @@ Administration<br>
 [E-Commerce-Rails7 Administration](https://e-commerce-rails7.onrender.com/admin)
 
 Email Testing<br>
-[E-Commerce-Rails7 App](https://e-commerce-rails7.onrender.com/letter_opener)
+[E-Commerce-Rails7 Email Testing](https://e-commerce-rails7.onrender.com/letter_opener)
 
 ## PoC App Outline
 
