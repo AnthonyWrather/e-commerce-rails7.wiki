@@ -2,7 +2,8 @@
 
 This is a PoC for a Ruby on Rails 7.1 E-Commerce application.
 
-It uses 
+It uses
+
 * Rails 7.1
 * DevContainers
 * Hotwire
@@ -10,7 +11,7 @@ It uses
 * Tailwind
 * postgresql
 
-It is deployed on [Render](https://www.render.com) for the website and database, an [AWS](https://aws.amazon.com) bucket for the images and it is integrated with a [Stripe](https://www.stripe.com) sandpit for simulated payments and to [ShipStation](https://www.shipengine.com/) for shipping. 
+It is deployed on [Render](https://www.render.com) for the website and database, an [AWS](https://aws.amazon.com) bucket for the images and it is integrated with a [Stripe](https://www.stripe.com) sandpit for simulated payments and to [ShipStation](https://www.shipengine.com/) for shipping.
 It is connected to [Google Analytics](https://analytics.google.com/analytics/) for some basic business intelligence and to enable future marketing options.
 
 It is still under construction with more features being added and bugs being squished every day.
@@ -33,11 +34,13 @@ Email Testing<br>
 For the PoC there is just a few basic features implemented.
 
 For Customers
+
 * 1 Level of Categories for the Products.
 * A Product can be a single item or there can be Size variants.
 * You can Checkout via Stripe, enter your delivery details and pay for your Products.
 
 For the Store Owner
+
 * A basic Dashboard displaying the last 7 days of sales and the most recent Unfulfilled Orders.
 * The ability to manage Categories.
 * The ability to manage Products.
@@ -48,16 +51,18 @@ For the Store Owner
 ## Accounts required
 
 For the Test environment.
-* GitHub - Source code.
-* Render - Hosting.
-* AWS - Image storage.
-* Stripe - Payments.
-* ShipStation - Shipping.
-* Google Analytics - Website usage.
-* DNS Service - If you want to use a Custom Domain Name.
+
+* GitHub - Source code. Copilot $10 USD 300 Requests or $39 USD 1500 Requests PM
+* Render - Hosting. Professional Account + Servers Approx $33 USD PM
+* AWS - Image storage. Free Account.
+* Stripe - Payments. Free Account.
+* ShipStation - Shipping. TBC
+* Google Analytics - Website usage. Free Account.
+* DNS Service - If you want to use a Custom Domain Name. Varies.
 
 For the Development environment you also need.
-* NGROK - To route the Webhook from Stripe to your local Dev Env.
+
+* NGROK - To route the Webhook from Stripe to your local Dev Env. Free Account.
 
 
 
